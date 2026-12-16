@@ -110,17 +110,17 @@ h2 {
 	}
 }
 
-/* A table's first column is usually a name (a metric, an option, a parameter): never break it
-   mid-word. Long values in the other columns still wrap. */
-.sl-markdown-content td:first-child > code {
-	white-space: nowrap;
-}
-
 /* Code in a heading is part of the title, not a separate box: mono, no background. */
 .sl-markdown-content :is(h1, h2, h3, h4) > code:not(:where(.not-content *)) {
 	padding: 0;
 	background: none;
 	font-size: 0.9em;
+}
+
+/* A table's first column is usually a name (a metric, an option, a parameter): never break it
+   mid-word. Long values in the other columns still wrap. */
+.sl-markdown-content td:first-child > code {
+	white-space: nowrap;
 }
 
 /* Callouts (src/remark/callouts.ts tags the blockquotes). Each kind looks as loud as it matters:
